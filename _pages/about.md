@@ -22,6 +22,8 @@ Currently I am a PhD student in the Information Systems Technology and Design (I
 
 Before joining SUTD, I received my Master of Library & Information Science from **East China Normal University** (2022–2024). Prior to that, I completed dual bachelor's degrees — in Business Administration from **East China Normal University** and in Global BBA from **Emlyon Business School** (2018–2022).
 
+> 💼 **Open to Internship Opportunities.** I’m currently looking for a **full-time internship** and am open to a wide range of roles and areas. I’m available for **3–6 months**, with the option to extend, and I’m flexible on location. Please feel free to reach out if you’d like to connect or know of an opportunity!
+
 📧 chen_huang[at]mymail[dot]sutd[dot]edu[dot]sg
 
 
